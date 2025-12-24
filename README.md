@@ -23,13 +23,26 @@ data modeling, and state management in a Linux CLI environment.
 ## Project Structure
 
 task-manager-cli/
-├── main.py # CLI interface
-├── task_manager.py # Task management logic
-├── task.py # Task data model
+
+├── main.py
+
+│ └── CLI interface and user interaction
+
+├── task_manager.py
+
+│ └── Task management logic
+
+├── task.py
+
+│ └── Task data model
+
 ├── data/
-│ └── .gitkeep # Keeps data directory in version control
-├── README.md
+
+│ └── .gitkeep (keeps data directory in version control)
+
 ├── .gitignore
+
+└── README.md 
 
 
 ## How to Run
